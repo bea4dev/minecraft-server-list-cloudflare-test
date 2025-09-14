@@ -1,0 +1,14 @@
+# !tyml servers.tyml
+
+[[servers]]
+ip = "azisaba.net"
+icon = "cod"
+name = "アジ鯖"
+description = "&7アジ鯖、楽しい。"
+
+[[servers]]
+ip = "play.seichi.click"
+port = 25565
+icon = "grass_block"
+name = "整地鯖"
+description = "整地の聖地、ここにあり"

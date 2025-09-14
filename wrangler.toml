@@ -1,0 +1,17 @@
+name = "backend"
+main = "build/worker/shim.mjs"
+compatibility_date = "2025-09-13"
+
+[build]
+command = "cargo install -q worker-build && worker-build --release"
+
+[[kv_namespaces]]
+binding = "SERVER_STATUS"
+id = "12449d231ff54a9bb4f598429e29f1a5"
+
+# 10分おきに監視
+[triggers]
+crons = ["*/3 * * * *"]
+
+[observability.logs]
+enabled = true
