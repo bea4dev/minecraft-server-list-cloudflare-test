@@ -11,7 +11,7 @@ id = "12449d231ff54a9bb4f598429e29f1a5"
 
 # 10分おきに監視
 [triggers]
-crons = ["*/3 * * * *"]
+crons = ["*/10 * * * *"]
 
 [observability.logs]
 enabled = true

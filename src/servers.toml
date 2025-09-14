@@ -1,7 +1,7 @@
 # !tyml servers.tyml
 
 [[servers]]
-ip = "azisaba.net"
+ip = "noblock.azisaba.net"
 icon = "cod"
 name = "アジ鯖"
 description = "&7アジ鯖、楽しい。"
